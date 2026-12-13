@@ -52,6 +52,23 @@ function hydrateProfile() {
 
   $("#footerYear").textContent = `${new Date().getFullYear()} // ${profile.handle}`;
 
+  // WhatsApp quick-chat buttons (otomatis muncul jika whatsappNumber diisi)
+  const cleanWa = (profile.whatsappNumber || "").replace(/[^0-9]/g, "");
+  if (cleanWa) {
+    const msg = encodeURIComponent(profile.whatsappMessage || "Halo Ilyaz!");
+    const waUrl = `https://wa.me/${cleanWa}?text=${msg}`;
+    const heroWa = $("#heroWhatsappBtn");
+    const contactWa = $("#contactWhatsappBtn");
+    if (heroWa) {
+      heroWa.href = waUrl;
+      heroWa.hidden = false;
+    }
+    if (contactWa) {
+      contactWa.href = waUrl;
+      contactWa.hidden = false;
+    }
+  }
+
   // Kinetic Marquee
   const marqueeTrack = $("#marqueeTrack");
   if (marqueeTrack && profile.marqueeItems) {

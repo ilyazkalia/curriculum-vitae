@@ -3,8 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GRAVITY // Interactive Web CV</title>
-  <meta name="description" content="Interactive anti-template Web CV & Vertical Showreel Portfolio." />
+  <title>Ilyaz Kalia — Interactive Web CV</title>
+  <meta name="description" content="AI Creative Developer &amp; Media Producer — Website berbasis AI &amp; animasi prosedural (NALAR, Ruang Rindu, Arsip Kelam)." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ilyazkalia.github.io/curriculum-vitae/" />
+  <meta property="og:title" content="Ilyaz Kalia — Interactive Web CV" />
+  <meta property="og:description" content="AI Creative Developer &amp; Media Producer. Website berbasis AI, animasi prosedural, dan portofolio interaktif." />
+  <meta property="og:image" content="https://ilyazkalia.github.io/curriculum-vitae/assets/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ilyaz Kalia — Interactive Web CV" />
+  <meta name="twitter:description" content="AI Creative Developer &amp; Media Producer — Creative AI &amp; Motion." />
+  <meta name="twitter:image" content="https://ilyazkalia.github.io/curriculum-vitae/assets/og-cover.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
@@ -45,6 +55,15 @@
     </div>
   </header>
 
+  <!-- Mobile Quick-Jump Bar (tampil khusus di layar HP/tablet) -->
+  <nav class="mobile-jump-bar" aria-label="Navigasi Cepat Mobile">
+    <a href="#manifesto" class="jump-pill">01.Manifesto</a>
+    <a href="#works" class="jump-pill">02.Karya</a>
+    <a href="#workflow" class="jump-pill">03.Kerja</a>
+    <a href="#experience" class="jump-pill">04.Timeline</a>
+    <a href="#contact" class="jump-pill">05.Kontak</a>
+  </nav>
+
   <main class="page-shell">
     <!-- HERO: IDENTITY + PORTRAIT BADGE + 9:16 VERTICAL CLIP DECK -->
     <section class="hero-section" id="top">
@@ -81,6 +100,7 @@
               <span>SALIN EMAIL</span>
               <span class="btn-arrow">↗</span>
             </button>
+            <a href="#" id="heroWhatsappBtn" target="_blank" rel="noopener noreferrer" class="btn-outline" hidden>WHATSAPP ↗</a>
             <a href="#works" class="btn-outline">LIHAT KARYA</a>
             <button type="button" class="btn-ghost" id="printCvBtn">PRINT / PDF</button>
           </div>
@@ -195,6 +215,9 @@
         <div class="contact-email-wrap">
           <span class="mono-xs muted-text">DIRECT_MAIL // KLIK UNTUK SALIN</span>
           <button type="button" class="giant-email" id="giantEmailBtn">ilyazkalia02@gmail.com</button>
+          <div class="contact-quick-actions">
+            <a href="#" id="contactWhatsappBtn" target="_blank" rel="noopener noreferrer" class="btn-primary" hidden>CHAT WHATSAPP ↗</a>
+          </div>
         </div>
 
         <div class="social-grid" id="socialGrid"></div>

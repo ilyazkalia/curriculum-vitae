@@ -19,6 +19,9 @@ export const CV_DATA = {
     avatarUrl: "./assets/avatar-placeholder.svg",
     avatarAlt: "Foto Profil Ilyaz Kalia",
     email: "ilyazkalia02@gmail.com",
+    // Isi nomor WA format internasional tanpa '+' (contoh: "6281234567890") agar tombol WhatsApp otomatis muncul
+    whatsappNumber: "",
+    whatsappMessage: "Halo Ilyaz, saya melihat Web CV Anda dan tertarik untuk berdiskusi.",
     marqueeItems: [
       "AI CREATIVE DEVELOPER",
       "PROCEDURAL ANIMATION",
