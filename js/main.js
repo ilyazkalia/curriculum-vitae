@@ -276,10 +276,8 @@ function initScrollEffects() {
   $$(".reveal-on-scroll").forEach((el) => observer.observe(el));
 }
 
-/* Live Clock & Telemetry Cursor */
+/* Custom Magnetic Cursor */
 function initTelemetryAndCursor() {
-  const coordsEl = $("#coordsReadout");
-  const clockEl = $("#clockReadout");
   const dot = $("#cursorDot");
   const ring = $("#cursorRing");
 
@@ -291,11 +289,6 @@ function initTelemetryAndCursor() {
   window.addEventListener("pointermove", (e) => {
     mouseX = e.clientX;
     mouseY = e.clientY;
-    if (coordsEl) {
-      const rx = String(Math.round(mouseX)).padStart(3, "0");
-      const ry = String(Math.round(mouseY)).padStart(3, "0");
-      coordsEl.textContent = `X:${rx} Y:${ry}`;
-    }
     if (dot) {
       dot.style.left = `${mouseX}px`;
       dot.style.top = `${mouseY}px`;
@@ -326,20 +319,6 @@ function initTelemetryAndCursor() {
       ring.classList.remove("is-hover");
     }
   });
-
-  function updateClock() {
-    if (!clockEl) return;
-    const now = new Date();
-    const formatted = now.toLocaleTimeString("id-ID", {
-      hour: "2-digit",
-      minute: "2-digit",
-      second: "2-digit",
-      hour12: false
-    });
-    clockEl.textContent = `LOCAL // ${formatted}`;
-  }
-  updateClock();
-  setInterval(updateClock, 1000);
 }
 
 function initControls() {
