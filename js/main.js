@@ -350,7 +350,6 @@ function initControls() {
   const cleanBtn = $("#toggleCleanMode");
   cleanBtn.addEventListener("click", () => {
     const isClean = document.body.classList.toggle("clean-mode");
-    if (gravityController) gravityController.setPaused(isClean);
     const labelSpan = cleanBtn.querySelector("span:last-child");
     if (labelSpan) labelSpan.textContent = isClean ? "DARK CV" : "LIGHT CV";
     showToast(isClean ? "MODE TERANG AKTIF (WARM ALABASTER)" : "MODE GELAP AKTIF (OBSIDIAN & GOLD)");

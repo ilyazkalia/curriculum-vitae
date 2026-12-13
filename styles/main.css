@@ -1397,19 +1397,11 @@ body.clean-mode .clip-ambient-glow {
 }
 
 body.clean-mode .gravity-arena {
-  height: auto;
-  padding: 1.15rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  background-image: radial-gradient(rgba(154, 114, 40, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(154, 114, 40, 0.14) 1px, transparent 1px);
 }
 
 body.clean-mode .skill-chip {
-  position: static !important;
-  transform: none !important;
-  box-shadow: 0 3px 10px rgba(28, 25, 23, 0.06);
-  cursor: default;
+  box-shadow: 0 6px 16px rgba(28, 25, 23, 0.12);
 }
 
 body.clean-mode .skill-chip[data-tone="gold"] {
