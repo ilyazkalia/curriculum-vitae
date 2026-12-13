@@ -83,7 +83,7 @@ export const CV_DATA = {
       { label: "FOKUS", value: "Creative AI & Motion" },
       { label: "KARYA AKTIF", value: "Wening Universe" },
       { label: "DOMISILI", value: "Tangerang, ID" },
-      { label: "PRINSIP", value: "Pesan Tersampaikan" }
+      { label: "PRINSIP", value: "Kejelasan Pesan" }
     ]
   },
 
