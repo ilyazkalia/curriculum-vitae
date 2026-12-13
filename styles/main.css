@@ -1159,10 +1159,11 @@ body.clean-mode .dot-indicator {
 .modal-panel {
   width: 100%;
   max-width: 900px;
+  max-height: 90vh;
+  overflow-y: auto;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 18px;
-  overflow: hidden;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
 }
 
