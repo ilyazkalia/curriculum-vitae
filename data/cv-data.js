@@ -80,7 +80,7 @@ export const CV_DATA = {
       "Bagi saya, hal terpenting dari sebuah karya adalah pesannya sampai. Lewat proyek edukasi seperti NALAR, tujuannya sederhana: membuat topik yang terdengar rumit menjadi lebih ringan dipahami dan bermanfaat untuk teman-teman di media sosial."
     ],
     quickStats: [
-      { label: "FOKUS", value: "Web AI & Animasi" },
+      { label: "FOKUS", value: "Creative AI & Motion" },
       { label: "KARYA AKTIF", value: "Wening Universe" },
       { label: "DOMISILI", value: "Tangerang, ID" },
       { label: "PRINSIP", value: "Pesan Tersampaikan" }
