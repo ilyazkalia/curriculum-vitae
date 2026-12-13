@@ -190,6 +190,8 @@ function openProjectModal(project) {
 
   const liveLink = $("#modalLiveLink");
   const repoLink = $("#modalRepoLink");
+  liveLink.textContent = project.primaryLabel || "LIVE DEMO ↗";
+  repoLink.textContent = project.secondaryLabel || "SOURCE CODE ↗";
   liveLink.href = project.liveUrl || "#";
   repoLink.href = project.repoUrl || "#";
   liveLink.style.display = project.liveUrl ? "inline-flex" : "none";
@@ -230,6 +232,23 @@ function initTiltCard() {
   card.addEventListener("pointerleave", () => {
     card.style.transform = "rotateX(0deg) rotateY(0deg)";
   });
+
+  // Subtle 3D hover tilt on How I Work cards (desktop fine pointer)
+  if (window.matchMedia("(pointer: fine)").matches) {
+    $$(".workflow-card").forEach((wfCard) => {
+      wfCard.addEventListener("pointermove", (e) => {
+        const rect = wfCard.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width;
+        const y = (e.clientY - rect.top) / rect.height;
+        const ry = (x - 0.5) * 9;
+        const rx = (0.5 - y) * 9;
+        wfCard.style.transform = `translateY(-4px) rotateX(${rx.toFixed(1)}deg) rotateY(${ry.toFixed(1)}deg)`;
+      });
+      wfCard.addEventListener("pointerleave", () => {
+        wfCard.style.transform = "";
+      });
+    });
+  }
 }
 
 /* Scroll Progress & Reveal */
@@ -332,8 +351,9 @@ function initControls() {
   cleanBtn.addEventListener("click", () => {
     const isClean = document.body.classList.toggle("clean-mode");
     if (gravityController) gravityController.setPaused(isClean);
-    if (bgController) bgController.setPaused(isClean);
-    showToast(isClean ? "MODE CLEAN CV AKTIF (SIAP PRINT/HRD)" : "MODE INTERACTIVE AKTIF");
+    const labelSpan = cleanBtn.querySelector("span:last-child");
+    if (labelSpan) labelSpan.textContent = isClean ? "DARK CV" : "LIGHT CV";
+    showToast(isClean ? "MODE TERANG AKTIF (WARM ALABASTER)" : "MODE GELAP AKTIF (OBSIDIAN & GOLD)");
   });
 
   $$(".filter-btn").forEach((btn) => {

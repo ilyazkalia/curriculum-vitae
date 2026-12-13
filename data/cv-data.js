@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * PUSAT DATA WEB CV (EDIT FILE INI AJA UNTUK GANTI KONTEN)
+ * PUSAT DATA WEB CV — ILYAZ KALIA
  * ============================================================================
  * Semua teks, foto, cuplikan video, project, pengalaman, dan kontak ada di sini.
  */
@@ -8,27 +8,27 @@
 export const CV_DATA = {
   // 1. IDENTITAS UTAMA
   profile: {
-    name: "NAMA LENGKAP LU",          // Contoh: "Yazid Rahman"
-    handle: "@username_lu",           // Contoh: "@yaz.dev"
-    role: "Creative Developer & Visual Storyteller",
-    tagline: "Merancang produk web & animasi prosedural yang nggak cuma jalan, tapi berkarakter.",
+    name: "Ilyaz Kalia",
+    handle: "@ilyazkalia",
+    role: "AI Creative Developer & Media Producer",
+    tagline:
+      "Mengembangkan website berbasis AI dan animasi prosedural yang memadukan kode, visual, dan pesan yang sampai ke audiens.",
     statusText: "AVAILABLE FOR PROJECTS",
-    location: "Indonesia (UTC+7)",
-    // Taruh file foto lu di folder `assets/` lalu ganti path di bawah ini.
+    location: "Tangerang, Indonesia (UTC+7)",
+    // Nanti pas di rumah, taruh foto profil di folder `assets/` lalu ganti path di bawah ini:
     avatarUrl: "./assets/avatar-placeholder.svg",
-    avatarAlt: "Foto Profil",
-    email: "email.lu@domain.com",
+    avatarAlt: "Foto Profil Ilyaz Kalia",
+    email: "ilyazkalia02@gmail.com",
     marqueeItems: [
-      "CREATIVE DEVELOPER",
+      "AI CREATIVE DEVELOPER",
       "PROCEDURAL ANIMATION",
       "WENING UNIVERSE",
-      "INTERACTIVE WEB",
+      "EDUCATIONAL MEDIA",
       "AVAILABLE FOR COLLABORATION"
     ]
   },
 
   // 2. SLIDE CUPLIKAN PENDEK 9:16 (VERTICAL CLIP DECK DI HERO)
-  // ambientColor: warna aura background yang otomatis berubah mengikuti slide aktif
   clips: [
     {
       id: "clip-nalar",
@@ -36,7 +36,7 @@ export const CV_DATA = {
       title: "Kenapa WiFi Tembus Tembok?",
       caption: "Visual explainer sains & teknologi dengan animasi prosedural.",
       videoUrl: "./assets/clips/nalar_clip.mp4",
-      ambientColor: "rgba(226, 194, 117, 0.28)", // Champagne Gold
+      ambientColor: "rgba(226, 194, 117, 0.28)",
       accentHex: "#E2C275",
       tag: "EXPLAINER"
     },
@@ -46,7 +46,7 @@ export const CV_DATA = {
       title: "Kota Wening — Alek & Juli",
       caption: "Komedi romantis abstrak 3D low-poly yang dibangun dari kode.",
       videoUrl: "./assets/clips/ruangrindu_clip.mp4",
-      ambientColor: "rgba(200, 109, 81, 0.28)", // Warm Terracotta
+      ambientColor: "rgba(200, 109, 81, 0.28)",
       accentHex: "#C86D51",
       tag: "3D LOW-POLY"
     },
@@ -56,7 +56,7 @@ export const CV_DATA = {
       title: "Shadow-Puppet Horror",
       caption: "Animasi horor siluet 2.5D dengan pencahayaan atmosferik per frame.",
       videoUrl: "./assets/clips/arsipkelam_clip.mp4",
-      ambientColor: "rgba(155, 72, 72, 0.30)", // Deep Crimson
+      ambientColor: "rgba(155, 72, 72, 0.30)",
       accentHex: "#D16666",
       tag: "2.5D HORROR"
     },
@@ -66,109 +66,124 @@ export const CV_DATA = {
       title: "IT Cyber Community",
       caption: "Serial edukasi teknologi bergaya 2.5D indie-comic cutout.",
       videoUrl: "./assets/clips/sekretech_clip.mp4",
-      ambientColor: "rgba(116, 152, 168, 0.28)", // Slate Mist Blue
+      ambientColor: "rgba(116, 152, 168, 0.28)",
       accentHex: "#7498A8",
       tag: "TECH EDU"
     }
   ],
 
-  // 3. TENTANG LU (MANIFESTO / BIO SINGKAT)
+  // 3. TENTANG SAYA (MANIFESTO)
   about: {
-    headline: "Gua nggak bikin web atau konten yang kelihatan kayak template sejuta umat.",
+    headline: "Berawal dari rasa penasaran, sekarang jadi kebiasaan belajar setiap hari.",
     paragraphs: [
-      "Ganti paragraf ini dengan cerita singkat tentang siapa lu, apa fokus utama lu sekarang, dan kenapa lu suka ngerjain gabungan antara kode dan visual.",
-      "Paragraf kedua bisa lu isi dengan pendekatan kerja lu—misalnya bagaimana lu membangun sistem animasi, web interaktif, atau produk digital yang punya identitas kuat."
+      "Saya menggabungkan website AI dan animasi prosedural bukan sekadar mengikuti tren, tetapi karena memang menikmati proses eksplorasi dan belajar hal baru setiap hari.",
+      "Bagi saya, hal terpenting dari sebuah karya adalah pesannya sampai. Lewat proyek edukasi seperti NALAR, tujuannya sederhana: membuat topik yang terdengar rumit menjadi lebih ringan dipahami dan bermanfaat untuk teman-teman di media sosial."
     ],
     quickStats: [
-      { label: "FOKUS", value: "Creative Tech & Motion" },
-      { label: "UNIVERSE", value: "4 Serial Aktif" },
-      { label: "BASE", value: "Indonesia / Remote" },
-      { label: "PENDEKATAN", value: "Anti-Template" }
+      { label: "FOKUS", value: "Web AI & Animasi" },
+      { label: "KARYA AKTIF", value: "Wening Universe" },
+      { label: "DOMISILI", value: "Tangerang, ID" },
+      { label: "PRINSIP", value: "Pesan Tersampaikan" }
     ]
   },
 
-  // 4. SKILL CHIPS (ARENA GRAVITASI INTERAKTIF)
+  // 4. SKILL CHIPS (ARENA GRAVITASI — SESUAI STACK NYATA GRAVITY)
   // tone: "gold" | "obsidian" | "ivory" | "terracotta"
   gravitySkills: [
-    { label: "JavaScript / TS", tone: "gold" },
+    { label: "JavaScript", tone: "gold" },
     { label: "HTML5 & CSS3", tone: "obsidian" },
-    { label: "Procedural Motion", tone: "ivory" },
-    { label: "Three.js / WebGL", tone: "terracotta" },
-    { label: "FFmpeg Pipeline", tone: "obsidian" },
-    { label: "React / Next.js", tone: "ivory" },
-    { label: "UI/UX Systems", tone: "gold" },
     { label: "Python", tone: "ivory" },
-    { label: "Git & CI/CD", tone: "obsidian" },
-    { label: "Storyboarding", tone: "terracotta" },
-    { label: "Canvas 2D", tone: "ivory" },
-    { label: "Problem Solving", tone: "gold" }
+    { label: "Three.js / WebGL", tone: "terracotta" },
+    { label: "Canvas 2D", tone: "obsidian" },
+    { label: "FFmpeg", tone: "ivory" },
+    { label: "Procedural Motion", tone: "gold" },
+    { label: "AI Workflows", tone: "ivory" },
+    { label: "Storyboarding", tone: "obsidian" },
+    { label: "VO Direction", tone: "terracotta" },
+    { label: "UI/UX Systems", tone: "ivory" },
+    { label: "Git & GitHub", tone: "gold" }
   ],
 
-  // 5. SELECTED WORKS / PROJECT PILIHAN
+  // 5. SELECTED WORKS / KARYA PILIHAN
   projects: [
     {
-      id: "proj-01",
+      id: "proj-nalar",
       year: "2026",
-      title: "Project Unggulan Pertama",
-      category: "Interactive Web / Product",
-      summary: "Deskripsi singkat 1-2 kalimat tentang apa yang lu bangun dan masalah apa yang diselesain.",
-      description: "Penjelasan lebih detail buat muncul di modal saat project diklik. Ceritain tantangan teknis, solusi yang lu ambil, dan hasil akhirnya.",
-      role: "Lead Developer & Designer",
-      stack: ["JavaScript", "Canvas API", "CSS Grid"],
-      metrics: "10k+ Monthly Users • 99 Lighthouse Score",
+      title: "NALAR",
+      category: "Educational Animation • Wening Universe",
+      summary:
+        "Serial edukasi visual yang membahas sains, teknologi, dan fenomena sehari-hari agar mudah dicerna di media sosial.",
+      description:
+        "NALAR adalah serial edukasi visual yang dirancang untuk menjawab rasa ingin tahu seputar sains dan teknologi secara ringkas. Diproduksi dengan riset naskah terstruktur, pengarahan voice-over AI, dan animasi prosedural berbasis kode agar pesan edukasinya tersampaikan dengan jelas.",
+      role: "Creator & Technical Producer",
+      stack: ["JavaScript", "Canvas 2D", "FFmpeg", "AI Voice-Over"],
+      metrics: "Serial Edukasi Aktif • Format Vertikal 9:16",
       imageUrl: "./assets/project-placeholder-1.svg",
-      liveUrl: "https://github.com/username-lu",
-      repoUrl: "https://github.com/username-lu"
+      primaryLabel: "INSTAGRAM ↗",
+      liveUrl: "https://www.instagram.com/nalar.wening",
+      secondaryLabel: "TIKTOK ↗",
+      repoUrl: "https://www.tiktok.com/@nalar.wening"
     },
     {
-      id: "proj-02",
-      year: "2025",
-      title: "Eksperimen Visual / Tooling",
-      category: "Creative Coding / Pipeline",
-      summary: "Tool atau eksperimen interaktif yang nunjukin sisi kreatif sekaligus skill teknis lu.",
-      description: "Ceritain arsitektur atau trik unik di balik project ini. Cocok buat nunjukin cara lu mikir sebagai engineer atau kreator.",
-      role: "Solo Creator",
-      stack: ["TypeScript", "WebGL", "Node.js"],
-      metrics: "Open Source • Automated Render Pipeline",
+      id: "proj-ruangrindu",
+      year: "2026",
+      title: "Ruang Rindu",
+      category: "3D Low-Poly Comedy • Wening Universe",
+      summary:
+        "Serial komedi romantis abstrak 3D low-poly berlatar Kota Wening tentang keseharian Alek dan Juli.",
+      description:
+        "Ruang Rindu memadukan penulisan dialog yang ringan dengan visual 3D low-poly prosedural yang dibangun dari kode. Mulai dari tata panggung, pergerakan kamera, ekspresi karakter, hingga sinkronisasi audio dirakit secara terprogram.",
+      role: "Creator, Writer & 3D Coder",
+      stack: ["Three.js", "JavaScript", "FFmpeg", "Procedural Rigging"],
+      metrics: "15+ Episode • 3D Code-Driven Animation",
       imageUrl: "./assets/project-placeholder-2.svg",
-      liveUrl: "https://github.com/username-lu",
-      repoUrl: "https://github.com/username-lu"
+      primaryLabel: "INSTAGRAM ↗",
+      liveUrl: "https://www.instagram.com/ruangrindu.wening",
+      secondaryLabel: "TIKTOK ↗",
+      repoUrl: "https://www.tiktok.com/@ruangrindu.wening"
     },
     {
-      id: "proj-03",
-      year: "2024",
-      title: "Sistem Aplikasi Fullstack",
-      category: "Fullstack / Dashboard",
-      summary: "Platform manajemen atau aplikasi nyata yang pernah lu kerjain untuk klien atau komunitas.",
-      description: "Jelasin dampak bisnis/komunitas dari project ini—misalnya mempercepat workflow 3x lipat atau dipakai aktif oleh tim.",
-      role: "Fullstack Engineer",
-      stack: ["React", "PostgreSQL", "Tailwind"],
-      metrics: "3x Faster Workflow • Production Ready",
+      id: "proj-arsipkelam",
+      year: "2026",
+      title: "Arsip Kelam",
+      category: "2.5D Shadow-Puppet Horror • Wening Universe",
+      summary:
+        "Serial horor atmosferik bergaya siluet 2.5D dengan tata cahaya dramatis dan panggung berdimensi kedalaman.",
+      description:
+        "Arsip Kelam mengeksplorasi penceritaan horor melalui gaya wayang bayangan 2.5D. Seluruh panggung Z-depth, animasi sendi karakter, pencahayaan per frame, dan atmosfer suara dibangun langsung lewat kode hingga ekspor video vertikal.",
+      role: "Creator & Pipeline Developer",
+      stack: ["JavaScript", "2.5D Canvas", "FFmpeg", "Sound Design"],
+      metrics: "22+ File Episode • 2.5D Shadow-Puppet Engine",
       imageUrl: "./assets/project-placeholder-3.svg",
-      liveUrl: "https://github.com/username-lu",
-      repoUrl: "https://github.com/username-lu"
+      primaryLabel: "INSTAGRAM ↗",
+      liveUrl: "https://www.instagram.com/arsipkelams",
+      secondaryLabel: "TIKTOK ↗",
+      repoUrl: "https://www.tiktok.com/@arsipkelam_"
     }
   ],
 
-  // 6. CARA KERJA / PILLARS (SECTION 03 / HOW I WORK)
+  // 6. PENDEKATAN KERJA (SECTION 03 / HOW I WORK)
   workflow: [
     {
       index: "01",
       title: "Build Without Bloat",
       tag: "ENGINEERING",
-      description: "Bikin produk web yang ringan, cepat, dan terstruktur rapi tanpa ketergantungan library yang nggak perlu."
+      description:
+        "Merancang website yang ringan, cepat, dan terstruktur rapi tanpa ketergantungan library yang tidak perlu."
     },
     {
       index: "02",
       title: "Motion With Purpose",
       tag: "INTERACTION",
-      description: "Setiap animasi dan transisi punya fungsi taktil yang bikin user betah eksplorasi, bukan sekadar rame."
+      description:
+        "Setiap animasi dan transisi dibuat memiliki fungsi visual yang memperjelas cerita, bukan sekadar hiasan."
     },
     {
       index: "03",
-      title: "Ship & Iterate",
-      tag: "DELIVERY",
-      description: "Fokus dari ide mentah sampai live di production—rapi di kode, jelas di hasil, gampang dikembangkan lagi."
+      title: "Message First",
+      tag: "STORYTELLING",
+      description:
+        "Teknologi dan AI hanyalah alat; fokus utamanya tetap memastikan pesan karya tersampaikan dengan jelas ke audiens."
     }
   ],
 
@@ -176,51 +191,40 @@ export const CV_DATA = {
   // type: "WORK" | "ORG" | "EDU"
   experience: [
     {
-      period: "2025 — SEKARANG",
-      role: "Creative / Fullstack Developer",
-      place: "Nama Perusahaan / Studio / Freelance",
+      period: "AGS 2023 — SEKARANG",
+      role: "Staff",
+      place: "FajarJayaStorindo",
       type: "WORK",
       highlights: [
-        "Membangun interface web interaktif dengan performa tinggi dan animasi halus.",
-        "Merancang pipeline produksi konten visual berbasis kode."
+        "Bergabung sejak 6 Agustus 2023 dan aktif menjalankan tanggung jawab sebagai Staff hingga saat ini."
       ]
     },
     {
-      period: "2024 — SEKARANG",
-      role: "Pengurus / Divisi Kreatif & Teknologi",
-      place: "IT Cyber Community (ITC) Universitas Pamulang",
+      period: "2021 — 2024",
+      role: "Kepala Departemen (2023–2024) • Anggota (2021–2024)",
+      place: "IT Cyber Community (ITC)",
       type: "ORG",
       highlights: [
-        "Menginisiasi project kolaborasi web & konten teknologi untuk komunitas.",
-        "Membantu koordinasi workshop dan pengembangan anggota baru."
+        "Mengelola seluruh divisi di bawah departemen dan mengoordinasikan para kepala divisi dalam menjalankan program kerja.",
+        "Aktif berkontribusi sejak 2021 hingga estafet kepengurusan diserahkan kepada generasi berikutnya pada tahun 2024."
       ]
     },
     {
-      period: "2023 — 2025",
-      role: "Frontend Engineer",
-      place: "Nama Startup / Komunitas Tech",
-      type: "WORK",
-      highlights: [
-        "Mengembangkan fitur utama aplikasi web dari desain hingga deployment.",
-        "Optimasi loading speed dan aksesibilitas."
-      ]
-    },
-    {
-      period: "2021 — 2025",
-      role: "S1 Teknik Informatika / Jurusan Lu",
-      place: "Nama Universitas Lu",
+      period: "LULUS 2021",
+      role: "Sekolah Menengah Atas (SMA)",
+      place: "SMAN 17 Kabupaten Tangerang",
       type: "EDU",
       highlights: [
-        "Aktif di komunitas IT & mengerjakan berbagai project kolaborasi."
+        "Menyelesaikan pendidikan menengah atas pada tahun 2021."
       ]
     }
   ],
 
   // 8. LINK SOSIAL & KONTAK
   socials: [
-    { label: "GitHub", url: "https://github.com/username-lu", handle: "/username-lu" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/username-lu", handle: "/in/username-lu" },
-    { label: "Instagram", url: "https://instagram.com/username-lu", handle: "@username-lu" },
-    { label: "X / Twitter", url: "https://x.com/username-lu", handle: "@username-lu" }
+    { label: "GitHub", url: "https://github.com/ilyazkalia", handle: "/ilyazkalia" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/ilyaz-kalia-199b08157", handle: "/in/ilyaz-kalia" },
+    { label: "Instagram", url: "https://www.instagram.com/yaz_kalia", handle: "@yaz_kalia" },
+    { label: "TikTok", url: "https://www.tiktok.com/@ilyazkalia", handle: "@ilyazkalia" }
   ]
 };
