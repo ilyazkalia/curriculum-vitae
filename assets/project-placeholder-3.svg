@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#181816"/>
+  <rect x="28" y="28" width="744" height="444" rx="12" stroke="#33332F" stroke-width="2" stroke-dasharray="8 8"/>
+  <rect x="330" y="150" width="140" height="140" rx="16" fill="#F4F3EE" fill-opacity="0.08" stroke="#F4F3EE" stroke-width="2"/>
+  <text x="400" y="345" text-anchor="middle" fill="#F4F3EE" font-family="monospace" font-size="20" font-weight="bold">PROJECT PREVIEW 03</text>
+  <text x="400" y="375" text-anchor="middle" fill="#8C8C84" font-family="monospace" font-size="14">Taruh screenshot project lu di assets/</text>
+</svg>

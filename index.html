@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRAVITY // Interactive Web CV</title>
+  <meta name="description" content="Interactive anti-template Web CV & Vertical Showreel Portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <!-- Living Background Layers -->
+  <canvas id="bgParticles" class="bg-particles" aria-hidden="true"></canvas>
+  <div class="bg-spotlight" id="bgSpotlight" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Top Telemetry Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="brand-mark">GRV—CV</span>
+      <span class="mono-pill" id="coordsReadout">X:000 Y:000</span>
+      <span class="mono-pill hide-sm" id="clockReadout">LOCAL // --:--:--</span>
+    </div>
+
+    <nav class="topbar-nav" aria-label="Navigasi Utama">
+      <a href="#manifesto" class="nav-link">01.Manifesto</a>
+      <a href="#works" class="nav-link">02.Works</a>
+      <a href="#workflow" class="nav-link">03.Method</a>
+      <a href="#experience" class="nav-link">04.Log</a>
+      <a href="#contact" class="nav-link">05.Contact</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button type="button" class="btn-mono" id="toggleCleanMode" title="Ubah ke mode CV bersih siap cetak">
+        <span class="dot-indicator"></span>
+        <span>CLEAN CV</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- HERO: IDENTITY + PORTRAIT BADGE + 9:16 VERTICAL CLIP DECK -->
+    <section class="hero-section" id="top">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-identity-row">
+            <!-- Compact 3D Tilt Portrait Badge -->
+            <div class="portrait-stage">
+              <div class="portrait-badge" id="tiltCard">
+                <div class="id-card-glare" id="cardGlare"></div>
+                <img id="heroAvatar" src="./assets/avatar-placeholder.svg" alt="Foto Profil" />
+              </div>
+            </div>
+
+            <div class="identity-meta">
+              <div class="status-badge">
+                <span class="pulse-dot"></span>
+                <span id="heroStatus">AVAILABLE FOR PROJECTS</span>
+              </div>
+              <div class="mono-xs muted-text">
+                <span id="cardHandle">@username_lu</span> &bull; <span id="cardLocation">Indonesia (UTC+7)</span>
+              </div>
+            </div>
+          </div>
+
+          <h1 class="hero-title" id="heroName">NAMA LENGKAP LU</h1>
+          <p class="hero-role" id="heroRole">Creative Developer &amp; Visual Storyteller</p>
+          <p class="hero-tagline" id="heroTagline">
+            Merancang produk web &amp; animasi prosedural yang nggak cuma jalan, tapi berkarakter.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn-primary" id="copyEmailBtn">
+              <span>SALIN EMAIL</span>
+              <span class="btn-arrow">↗</span>
+            </button>
+            <a href="#works" class="btn-outline">LIHAT KARYA</a>
+            <button type="button" class="btn-ghost" id="printCvBtn">PRINT / PDF</button>
+          </div>
+        </div>
+
+        <!-- 9:16 VERTICAL CLIP DECK -->
+        <div class="clip-deck-stage">
+          <div class="clip-ambient-glow" id="clipAmbientGlow" aria-hidden="true"></div>
+
+          <div class="clip-deck-header">
+            <span class="mono-xs accent-text">● SHOWREEL_9:16</span>
+            <span class="mono-xs muted-text" id="clipCounter">01 / 04</span>
+          </div>
+
+          <div class="clip-stack" id="clipStack" aria-label="Cuplikan Konten Vertikal">
+            <!-- Cards injected by js/clipdeck.js -->
+          </div>
+
+          <div class="clip-controls">
+            <button type="button" class="clip-nav-btn" id="clipPrevBtn" aria-label="Cuplikan sebelumnya">← PREV</button>
+            <button type="button" class="clip-nav-btn" id="clipMuteBtn" aria-label="Suara video">SOUND: OFF</button>
+            <button type="button" class="clip-nav-btn" id="clipNextBtn" aria-label="Cuplikan berikutnya">NEXT →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUBTLE KINETIC MARQUEE -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack"></div>
+      </div>
+
+      <!-- INTERACTIVE GRAVITY ARENA -->
+      <div class="gravity-wrapper reveal-on-scroll">
+        <div class="gravity-toolbar">
+          <div class="gravity-title">
+            <span class="mono-xs accent-text">● INTERACTIVE SKILL ARENA</span>
+            <span class="mono-xs muted-text hide-sm">— Tarik, lempar, atau tabrakin badge skill</span>
+          </div>
+          <div class="gravity-controls">
+            <button type="button" class="chip-ctrl" id="btnZeroG">ZERO-G: OFF</button>
+            <button type="button" class="chip-ctrl" id="btnShake">SHAKE!</button>
+            <button type="button" class="chip-ctrl" id="btnResetGravity">DROP ULANG</button>
+          </div>
+        </div>
+        <div class="gravity-arena" id="gravityArena" aria-label="Arena Fisika Skill Interaktif"></div>
+      </div>
+    </section>
+
+    <!-- 01. MANIFESTO / ABOUT -->
+    <section class="section-block reveal-on-scroll" id="manifesto">
+      <div class="section-header">
+        <span class="section-index">01 / MANIFESTO</span>
+        <h2 class="section-title">BUKAN SEKADAR DAFTAR RIWAYAT.</h2>
+      </div>
+
+      <div class="manifesto-grid">
+        <div class="manifesto-lead">
+          <p class="lead-statement" id="aboutHeadline"></p>
+        </div>
+        <div class="manifesto-body" id="aboutParagraphs"></div>
+      </div>
+
+      <div class="stats-strip" id="quickStatsStrip"></div>
+    </section>
+
+    <!-- 02. SELECTED WORKS -->
+    <section class="section-block reveal-on-scroll" id="works">
+      <div class="section-header">
+        <span class="section-index">02 / SELECTED WORKS</span>
+        <h2 class="section-title">PROYEK &amp; EKSPERIMEN.</h2>
+      </div>
+
+      <div class="works-list" id="worksList"></div>
+    </section>
+
+    <!-- 03. HOW I WORK / METHOD -->
+    <section class="section-block reveal-on-scroll" id="workflow">
+      <div class="section-header">
+        <span class="section-index">03 / HOW I WORK</span>
+        <h2 class="section-title">CARA GUA EKSEKUSI KERJAAN.</h2>
+      </div>
+
+      <div class="workflow-grid" id="workflowGrid"></div>
+    </section>
+
+    <!-- 04. EXPERIENCE, ORG & EDUCATION LOG -->
+    <section class="section-block reveal-on-scroll" id="experience">
+      <div class="section-header header-with-filter">
+        <div>
+          <span class="section-index">04 / TIMELINE LOG</span>
+          <h2 class="section-title">JEJAK KERJA, ORG &amp; BELAJAR.</h2>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Filter Pengalaman">
+          <button type="button" class="filter-btn active" data-filter="ALL">ALL</button>
+          <button type="button" class="filter-btn" data-filter="WORK">WORK</button>
+          <button type="button" class="filter-btn" data-filter="ORG">ORG</button>
+          <button type="button" class="filter-btn" data-filter="EDU">EDU</button>
+        </div>
+      </div>
+
+      <div class="timeline-list" id="timelineList"></div>
+    </section>
+
+    <!-- 05. CONTACT TERMINAL -->
+    <section class="section-block contact-section reveal-on-scroll" id="contact">
+      <div class="section-header">
+        <span class="section-index">05 / INIT_CONTACT</span>
+        <h2 class="section-title">AYO BIKIN SESUATU YANG GAK BIASA.</h2>
+      </div>
+
+      <div class="contact-box">
+        <div class="contact-email-wrap">
+          <span class="mono-xs muted-text">DIRECT_MAIL // KLIK BUAT SALIN</span>
+          <button type="button" class="giant-email" id="giantEmailBtn">email.lu@domain.com</button>
+        </div>
+
+        <div class="social-grid" id="socialGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>OBSIDIAN &amp; CHAMPAGNE EDITION // GITHUB PAGES READY</span>
+    <span id="footerYear">2026</span>
+  </footer>
+
+  <!-- PROJECT INSPECTOR MODAL -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-topbar">
+        <span class="mono-xs accent-text" id="modalCategory">CATEGORY</span>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tutup modal">ESC / TUTUP ✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <div class="modal-info">
+          <div class="mono-xs muted-text" id="modalYearRole"></div>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-metrics" id="modalMetrics"></div>
+          <div class="modal-stack" id="modalStack"></div>
+          <div class="modal-links">
+            <a id="modalLiveLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">LIVE DEMO ↗</a>
+            <a id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline">SOURCE CODE ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
